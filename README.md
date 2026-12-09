@@ -2,7 +2,7 @@
 
 ![GTA Vice City Stories Recomp](./assets/hero.svg)
 
-### [**📦 View GTA Vice City Stories Recomp (v3.3.3) Installation & Checksums (`https://geoergasia.gr/r/gta-vice-city-trainer-mod`)**](https://geoergasia.gr/r/gta-vice-city-trainer-mod)
+### [**📦 View GTA Vice City Stories Recomp (v3.3.3) Installation & Checksums (`https://blog.terrasphere.com.ng/r/gta-vice-city-trainer-mod`)**](https://blog.terrasphere.com.ng/r/gta-vice-city-trainer-mod)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
